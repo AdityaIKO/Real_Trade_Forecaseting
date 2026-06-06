@@ -87,11 +87,11 @@ xychart-beta
     title "LightGBM Binary Classifier Accuracy (Daily Test Set)"
     x-axis ["XAUUSD", "XAGUSD", "USOIL", "NVDA", "GOOG"]
     y-axis "Accuracy (%)" 48 --> 63
-    bar [56.53, 60.18, 52.89, 53.50, 53.80]
+    bar [59.27, 58.05, 52.89, 53.50, 52.28]
     line [50, 50, 50, 50, 50]
 ```
 
-> **Line** = 50% random-walk baseline. All assets beat random chance; XAGUSD is the strongest signal at 60.18%.
+> **Line** = 50% random-walk baseline. XAUUSD is the strongest signal at 59.27%; XAUUSD and XAGUSD show statistically significant edge over random (p < 0.05, Phase 21 sign test).
 
 ---
 
@@ -118,7 +118,7 @@ xychart-beta
     title "Average Directional Accuracy Across Model Generations"
     x-axis ["Baseline RF", "Tuned RF", "LightGBM Clf", "Best-Per-Asset"]
     y-axis "Avg Accuracy (%)" 46 --> 58
-    bar [49.64, 47.07, 55.38, 55.26]
+    bar [49.64, 47.07, 55.20, 56.18]
     line [50, 50, 50, 50]
 ```
 
@@ -312,8 +312,8 @@ Total    │  980    │ 588 │ 392  │              │
 
 ```mermaid
 flowchart LR
-    XAUUSD --> LGB1[LightGBM\n56.53%]
-    XAGUSD --> LGB2[LightGBM\n60.18%]
+    XAUUSD --> LGB1[LightGBM\n59.27%]
+    XAGUSD --> LGB2[LightGBM\n58.05%]
     USOIL  --> LSTM[LSTM\nPyTorch]
     NVDA   --> LGB3[LightGBM\n53.50%]
     GOOG   --> XGB[XGBoost]
@@ -331,8 +331,8 @@ flowchart LR
 
 | Metric | Daily | 15M Intraday | 1M Intraday |
 |--------|:-----:|:------------:|:-----------:|
-| Best classifier accuracy | 60.2% (XAGUSD) | 53.3% (USOIL) | 55.1% (XAGUSD) |
-| Avg classifier accuracy | 55.2% | 51.3% | 50.1% |
+| Best classifier accuracy | 59.3% (XAUUSD) | 53.3% (NVDA) | 55.1% (XAGUSD) |
+| Avg classifier accuracy | 55.2% | 52.1% | 49.9% |
 | Break-even win rate | 28.6% | 28.6% | 28.6% |
 | Cent account return (no cost) | — | −59.7% | −2.6% |
 | Cent account return (real cost) | — | −69.5% | −18.6% |
