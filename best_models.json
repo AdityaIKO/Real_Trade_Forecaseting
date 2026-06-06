@@ -1,0 +1,32 @@
+{
+  "XAUUSD": {
+    "clf": "lgb",
+    "accuracy": 0.5927,
+    "model_file": "models/lgb_clf_XAUUSD.pkl",
+    "notes": "LightGBM classifier, Phase 06. Evaluated in Phase 20b."
+  },
+  "XAGUSD": {
+    "clf": "lgb",
+    "accuracy": 0.5805,
+    "model_file": "models/lgb_clf_XAGUSD.pkl",
+    "notes": "LightGBM classifier, Phase 06. Evaluated in Phase 20b."
+  },
+  "USOIL": {
+    "clf": "lstm",
+    "accuracy": 0.5508,
+    "model_file": "models/lstm_USOIL.pt",
+    "notes": "LSTM classifier, Phase 18. Beat LGB (0.5289) on USOIL."
+  },
+  "NVDA": {
+    "clf": "lgb",
+    "accuracy": 0.5350,
+    "model_file": "models/lgb_clf_NVDA.pkl",
+    "notes": "LightGBM classifier, Phase 06. Evaluated in Phase 20b."
+  },
+  "GOOG": {
+    "clf": "xgb",
+    "accuracy": 0.5502,
+    "model_file": "models/xgb_clf_GOOG.pkl",
+    "notes": "XGBoost classifier, Phase 17. Beat LGB (0.5228) on GOOG."
+  }
+}
